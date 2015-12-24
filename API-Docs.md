@@ -3,7 +3,8 @@
 
 ```json
 {
-  "date": "23/12/2015"
+  "date": "23/12/2015",
+  "zip_code": "27701"
 }
 ```
 
@@ -13,9 +14,9 @@ Response: 200
   "activities": [
     {
       "id": 1,
-      "percentage_outside": 70.0,
-      "inside": 6,
-      "outside": 14
+      "percentage_outside": 50,
+      "inside": 1,
+      "outside": 1
     }
   ]
 }
@@ -27,8 +28,8 @@ Response: 200
 {
   "activities": [
     {
-      "lat": "0.5591809484172359",
-      "lng": "36.705929738719334",
+      "lat": "78.59590470120625",
+      "lng": "-37.91254262593742",
       "location": "outside"
     }
   ]
@@ -59,82 +60,82 @@ Response: 200
   "air_quality_observations": [
     {
       "id": 11,
-      "aqi": 73,
-      "category": "Moderate",
-      "date_observed": "2015-12-23T16:06:34.465Z",
-      "hour_observed": 5,
+      "aqi": 127,
+      "category": "Unhealthy for Sensitive Groups",
+      "date_observed": "2015-12-23T21:07:34.417Z",
+      "hour_observed": 18,
       "lat": 40.5,
-      "local_time_zone": "Asia/Jerusalem",
+      "local_time_zone": "America/Regina",
       "lng": 47.5,
       "parameter_name": "03",
       "reporting_area": "R'lyeh",
-      "state_code": "DE",
-      "created_at": "2015-12-23T16:11:24.676Z",
-      "updated_at": "2015-12-23T16:11:24.676Z",
+      "state_code": "NE",
+      "created_at": "2015-12-23T21:11:02.420Z",
+      "updated_at": "2015-12-23T21:11:02.420Z",
       "zip_code": null
     },
     {
       "id": 12,
-      "aqi": 10,
-      "category": "Good",
-      "date_observed": "2015-12-23T16:10:25.946Z",
-      "hour_observed": 4,
+      "aqi": 82,
+      "category": "Moderate",
+      "date_observed": "2015-12-23T21:06:09.601Z",
+      "hour_observed": 10,
       "lat": 40.5,
-      "local_time_zone": "Asia/Tokyo",
+      "local_time_zone": "Europe/Copenhagen",
       "lng": 47.5,
       "parameter_name": "03",
       "reporting_area": "R'lyeh",
-      "state_code": "AZ",
-      "created_at": "2015-12-23T16:11:24.679Z",
-      "updated_at": "2015-12-23T16:11:24.679Z",
+      "state_code": "ME",
+      "created_at": "2015-12-23T21:11:02.425Z",
+      "updated_at": "2015-12-23T21:11:02.425Z",
       "zip_code": null
     },
     {
       "id": 13,
-      "aqi": 79,
-      "category": "Moderate",
-      "date_observed": "2015-12-23T16:10:59.522Z",
-      "hour_observed": 5,
+      "aqi": 15,
+      "category": "Good",
+      "date_observed": "2015-12-23T21:07:10.320Z",
+      "hour_observed": 2,
       "lat": 40.5,
-      "local_time_zone": "Asia/Baghdad",
+      "local_time_zone": "Europe/Warsaw",
       "lng": 47.5,
       "parameter_name": "03",
       "reporting_area": "R'lyeh",
-      "state_code": "OK",
-      "created_at": "2015-12-23T16:11:24.681Z",
-      "updated_at": "2015-12-23T16:11:24.681Z",
+      "state_code": "SD",
+      "created_at": "2015-12-23T21:11:02.428Z",
+      "updated_at": "2015-12-23T21:11:02.428Z",
       "zip_code": null
     },
     {
       "id": 14,
-      "aqi": 59,
-      "category": "Moderate",
-      "date_observed": "2015-12-23T16:09:41.351Z",
-      "hour_observed": 24,
+      "aqi": 37,
+      "category": "Good",
+      "date_observed": "2015-12-23T21:10:51.025Z",
+      "hour_observed": 25,
       "lat": 40.5,
-      "local_time_zone": "Pacific/Auckland",
+      "local_time_zone": "Asia/Kolkata",
       "lng": 47.5,
       "parameter_name": "03",
       "reporting_area": "R'lyeh",
-      "state_code": "NV",
-      "created_at": "2015-12-23T16:11:24.683Z",
-      "updated_at": "2015-12-23T16:11:24.683Z",
+      "state_code": "AL",
+      "created_at": "2015-12-23T21:11:02.430Z",
+      "updated_at": "2015-12-23T21:11:02.430Z",
       "zip_code": null
     },
     {
       "id": 15,
-      "aqi": 77,
-      "category": "Moderate",
-      "date_observed": "2015-12-23T16:07:17.840Z",
-      "hour_observed": 7,
+      "aqi": 136,
+      "category": "Unhealthy for Sensitive Groups",
+      "date_observed": "2015-12-23T21:10:50.093Z",
+      "hour_observed": 8,
       "lat": 40.5,
-      "local_time_zone": "Asia/Tehran",
+      "local_time_zone": "Pacific/Midway",
       "lng": 47.5,
       "parameter_name": "03",
       "reporting_area": "R'lyeh",
-      "state_code": "SC",
-      "created_at": "2015-12-23T16:11:24.686Z",
-      "updated_at": "2015-12-23T16:11:24.686Z",
+      "state_code": "TX",
+      "created_at": "2015-12-23T21:11:02.433Z",
+      "updated_at": "2015-12-23T21:11:02.433Z",
       "zip_code": null
     }
   ]
